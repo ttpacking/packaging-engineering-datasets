@@ -1,0 +1,44 @@
+[
+  {
+    "hs_code": "4819.10",
+    "category": "Paper & Box Packaging",
+    "official_description": "Cartons, boxes and cases, of corrugated paper or paperboard",
+    "common_products": ["E-Flute corrugated mailer boxes", "B-Flute shipping boxes", "FEFCO 0427 subscription boxes"],
+    "reference_url": "https://box.ttpacking.com/solutions/corrugated-mailers"
+  },
+  {
+    "hs_code": "4819.20",
+    "category": "Paper & Box Packaging",
+    "official_description": "Folding cartons, boxes and cases, of non-corrugated paper or paperboard",
+    "common_products": ["SBS/CCNB folding cartons", "Luxury rigid setup boxes", "Flat-pack collapsible magnetic boxes", "ASTM D3475 child-resistant paper boxes"],
+    "reference_url": "https://box.ttpacking.com/solutions/folding-cartons"
+  },
+  {
+    "hs_code": "4819.40",
+    "category": "Flexible & Paper Bags",
+    "official_description": "Other sacks and bags, including cones, of paper or paperboard",
+    "common_products": ["Kraft paper stand-up pouches", "Paper-laminated barrier bags"],
+    "reference_url": "https://ttpacking.com/solutions/kraft-paper-pouch"
+  },
+  {
+    "hs_code": "4819.50",
+    "category": "Paper & Box Packaging",
+    "official_description": "Other packing containers, including record sleeves, of paper or paperboard",
+    "common_products": ["Spiral-wound eco paper tubes", "Rolled-edge tea canisters", "Push-up cosmetic paper tubes"],
+    "reference_url": "https://box.ttpacking.com/solutions/eco-paper-tubes"
+  },
+  {
+    "hs_code": "3923.21",
+    "category": "Flexible Packaging",
+    "official_description": "Sacks and bags (including cones) of polymers of ethylene",
+    "common_products": ["Mono-PE recyclable stand-up pouches", "PE ziplock bags", "Lay-flat PE pouches"],
+    "reference_url": "https://ttpacking.com/solutions/stand-up-pouch"
+  },
+  {
+    "hs_code": "3923.29",
+    "category": "Flexible Packaging",
+    "official_description": "Sacks and bags (including cones) of other plastics",
+    "common_products": ["Aluminum foil coffee bags", "Quad-seal pet food bags", "Retort & spout pouches"],
+    "reference_url": "https://ttpacking.com/solutions/flat-bottom-pouch"
+  }
+]
